@@ -34,6 +34,18 @@ export const SITE = {
       handle: "@avatarsrealm",
       href: "https://www.tiktok.com/@avatarsrealm",
     },
+    {
+      network: "facebook",
+      label: "Facebook",
+      handle: "Avatars Realm",
+      href: "https://www.facebook.com/profile.php?id=61597196000024",
+    },
+    {
+      network: "linkedin",
+      label: "LinkedIn",
+      handle: "Avatars Realm",
+      href: "https://www.linkedin.com/company/avatars-realm/",
+    },
   ],
 } as const;
 

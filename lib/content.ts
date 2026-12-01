@@ -624,14 +624,14 @@ export const LEADERSHIP = [
     role: "Founder and Director",
     name: "Ricardo Bessit" as string,
     focus:
-      "Runs Avatars Realm end to end — the academy programme, the arena floor and the event calendar.",
+      "Ricardo Bessit is an internationally accredited Esports Gaming Coach and the founder of Avatars Realm. Combining Gen.G esports management training with experience in IT Audit, solutions development and IT security, he is building credible player-development and competition pathways for South African esports.",
     note: "Director, Avatars Realm (Pty) Ltd.",
   },
   {
     role: "Founding Partner & Director: Marketing and Communications",
     name: "Kayleen Bessit" as string,
     focus:
-      "Kayleen brings a wealth of marketing and communications experience from Telesure, KFC Africa and MAST, a Vodacom subsidiary. She leads Avatars Realm’s brand, communications and community outreach.",
+      "Kayleen brings a wealth of PR, Communications and Media Relations experience from Absa, Telesure, 7de Laan, KFC Africa and MAST — a subsidiary of Vodacom. She leads Avatars Realm’s brand, communications and community outreach.",
     note: "",
   },
 ] as const;
